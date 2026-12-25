@@ -1,16 +1,38 @@
-## Hi there 👋
+# Greetings, I'm Nicole-Sullivan-917 🛰️
 
-<!--
-**Nicole-Sullivan-917/Nicole-Sullivan-917** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data scientist who is into piano
 
-Here are some ideas to get you started:
+### A few things about me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎯 Interested in performance and type systems
+- 📍 Based in Quebec City, QC, Canada
+
+### Languages
+
+- Speaks Spanish, Thai & a bit of Norwegian
+
+### Fun fact
+
+- ⚡ I name my servers after Greek gods.
+
+### Things I build with
+
+- `Swift & iOS`
+- `OCaml`
+- `Elixir`
+- `JavaScript & React`
+- `HTML & CSS`
+- `TypeScript & Next.js`
+- `PHP`
+
+### On my radar
+
+- performance
+- type systems
+
+### When I'm not coding
+
+- Loves chess
+- A firm believer in good documentation
+
+_Have a good one!_
